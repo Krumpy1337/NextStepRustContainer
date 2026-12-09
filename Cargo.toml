@@ -10,6 +10,8 @@ rfd = { version = "0.18", default-features = false }
 tao = "0.38"
 url = "2"
 wry = "0.58.2"
+webview2-com = "0.39.1"
+windows = { version = "0.62.2", features = ["Win32_UI_Input_KeyboardAndMouse"] }
 
 [build-dependencies]
 winresource = "0.1"

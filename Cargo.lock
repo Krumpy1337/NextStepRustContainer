@@ -1204,6 +1204,8 @@ dependencies = [
  "rfd",
  "tao",
  "url",
+ "webview2-com",
+ "windows",
  "winresource",
  "wry",
 ]

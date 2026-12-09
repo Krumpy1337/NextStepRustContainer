@@ -39,6 +39,10 @@ tools are only needed on the build PC. No installer is included.
 ## Behavior and storage
 
 - Native resizable window with normal Windows minimize/maximize/close controls.
+- **F11** or **Alt+Enter** toggles borderless fullscreen on the current monitor.
+  Press either shortcut again to restore the previous window size and position.
+  Shortcuts work while web content, including text fields and embedded frames, is
+  focused. Holding the keys does not repeatedly toggle fullscreen.
 - Original retro cube icon embedded in the executable, title bar, and taskbar.
 - Cookies, guest files, preferences, and browser storage persist under
   `%LOCALAPPDATA%\NextStepDesktop\WebView2`, independently of Edge or Chrome.
