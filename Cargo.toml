@@ -1,0 +1,19 @@
+[package]
+name = "nextstep-desktop"
+version = "0.1.0"
+edition = "2024"
+description = "A lightweight Windows WebView2 wrapper for NextStep on the web"
+
+[dependencies]
+open = "5"
+rfd = { version = "0.18", default-features = false }
+tao = "0.38"
+url = "2"
+wry = "0.58.2"
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+lto = "thin"
+strip = true
